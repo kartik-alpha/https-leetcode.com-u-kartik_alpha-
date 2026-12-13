@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0015-3sum) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0042-trapping-rain-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -311,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0206-reverse-linked-list) |
