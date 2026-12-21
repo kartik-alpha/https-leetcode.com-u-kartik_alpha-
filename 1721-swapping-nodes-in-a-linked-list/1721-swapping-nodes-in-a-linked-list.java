@@ -11,18 +11,16 @@
 class Solution {
     public ListNode swapNodes(ListNode head, int k) {
         ListNode fast = head;
-        ListNode slow = head;
         
-        // 1. Move fast pointer to the kth node from the beginning
+      
         for (int i = 1; i < k; i++) {
             fast = fast.next;
         }
-        
-        // Save a reference to the kth node from the beginning
+
         ListNode firstK = fast;
+        ListNode slow = head;
         
-        // 2. Move both fast and slow until fast reaches the last node.
-        // When fast hits the end, slow will be at the kth node from the end.
+        
         while (fast.next != null) {
             fast = fast.next;
             slow = slow.next;
