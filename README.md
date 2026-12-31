@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0125-valid-palindrome](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0151-reverse-words-in-a-string) |
+| [0205-isomorphic-strings](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0290-word-pattern) |
 | [0392-is-subsequence](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0443-string-compression) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0160-intersection-of-two-linked-lists) |
+| [0205-isomorphic-strings](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0290-word-pattern) |
 | [0523-continuous-subarray-sum](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0525-contiguous-array) |
