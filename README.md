@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0055-jump-game) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0011-container-with-most-water) |
+| [0044-wildcard-matching](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0044-wildcard-matching) |
 | [0045-jump-game-ii](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0410-split-array-largest-sum) |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0044-wildcard-matching](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0044-wildcard-matching) |
 | [0125-valid-palindrome](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0205-isomorphic-strings) |
@@ -255,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0002-add-two-numbers) |
+| [0044-wildcard-matching](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0044-wildcard-matching) |
 | [0206-reverse-linked-list](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/kartik-alpha/https-leetcode.com-u-kartik_alpha-/tree/master/0509-fibonacci-number) |
